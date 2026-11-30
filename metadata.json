@@ -1,0 +1,8 @@
+{
+  "name": "Remix Oiy",
+  "description": "Game for Heroes play",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
